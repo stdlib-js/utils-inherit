@@ -2,6 +2,40 @@
 
 > Package changelog.
 
+<section class="release" id="unreleased">
+
+## Unreleased (2026-12-12)
+
+<section class="commits">
+
+### Commits
+
+<details>
+
+-   [`19ab495`](https://github.com/stdlib-js/stdlib/commit/19ab4955990b3711db3f0b6bc68b7b63edc20e9c) - **bench:** add benchmark [(#15245)](https://github.com/stdlib-js/stdlib/pull/15245) _(by Philipp Burckhardt)_
+
+</details>
+
+</section>
+
+<!-- /.commits -->
+
+<section class="contributors">
+
+### Contributors
+
+A total of 1 person contributed to this release. Thank you to this contributor:
+
+-   Philipp Burckhardt
+
+</section>
+
+<!-- /.contributors -->
+
+</section>
+
+<!-- /.release -->
+
 <section class="release" id="v0.2.3">
 
 ## 0.2.3 (2026-02-01)
